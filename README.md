@@ -1,6 +1,6 @@
-# Lớp 2 Vui Học
+# Lớp 4 Vui Học
 
-Website học Toán và từ vựng tiếng Anh dành cho học sinh lớp 2. Built with React, TypeScript, and Vite.
+Website học Toán và từ vựng tiếng Anh dành cho học sinh lớp 4. Built with React, TypeScript, and Vite.
 
 ## Run locally
 

@@ -6,7 +6,7 @@ export const copy = {
     navGames: 'Trò chơi',
     navVocab: 'Từ vựng',
     navAbout: 'Giới thiệu',
-    eyebrow: '✦ TOÁN LỚP 2 • VIỆT – ANH',
+    eyebrow: '✦ TOÁN LỚP 4 • VIỆT – ANH',
     heroFirst: 'Vui học Toán,',
     heroSecond: 'vui nói tiếng Anh!',
     heroDescription:
@@ -28,13 +28,13 @@ export const copy = {
     vocabTitle: 'Từ vựng Toán học',
     vocabSubtitle: 'Nhấn nút loa để nghe và luyện phát âm tiếng Anh.',
     vocabCount: '8 từ cơ bản',
-    aboutTitle: 'Về Lớp 2 Vui Học',
+    aboutTitle: 'Về Lớp 4 Vui Học',
     aboutText:
-      'Đây là góc học tập trực tuyến dành cho các bạn nhỏ lớp 2. Các em vừa ôn luyện kiến thức Toán, vừa làm quen với những từ tiếng Anh gần gũi thông qua trò chơi và hoạt động nghe – nói vui nhộn.',
+      'Đây là góc học tập trực tuyến dành cho các bạn nhỏ lớp 4. Các em vừa ôn luyện kiến thức Toán, vừa làm quen với những từ tiếng Anh gần gũi thông qua trò chơi và hoạt động nghe – nói vui nhộn.',
     aboutEnglish:
       'Welcome to our fun learning corner! Practise Math, learn useful English words and build confidence through games, listening and speaking.',
     aboutClosing: 'Hãy chọn một trò chơi, đọc câu hỏi thật kĩ và tự tin chinh phục thử thách nhé!',
-    footer: 'Lớp 2 Vui Học • Học vui mỗi ngày cùng Bạn Cú Giỏi 🦉',
+    footer: 'Lớp 4 Vui Học • Học vui mỗi ngày cùng Bạn Cú Giỏi 🦉',
     back: '← Thư viện trò chơi',
     question: 'Câu',
     of: '/',
@@ -62,7 +62,7 @@ export const copy = {
     navGames: 'Games',
     navVocab: 'Vocabulary',
     navAbout: 'About',
-    eyebrow: '✦ GRADE 2 MATH • VIETNAMESE – ENGLISH',
+    eyebrow: '✦ GRADE 4 MATH • VIETNAMESE – ENGLISH',
     heroFirst: 'Math can be fun,',
     heroSecond: 'English can too!',
     heroDescription:
@@ -84,13 +84,13 @@ export const copy = {
     vocabTitle: 'Math vocabulary',
     vocabSubtitle: 'Tap the speaker to listen and practise English pronunciation.',
     vocabCount: '8 useful words',
-    aboutTitle: 'About Grade 2 Fun Learning',
+    aboutTitle: 'About Grade 4 Fun Learning',
     aboutText:
-      'A cheerful online learning corner for grade-two students. Practise Math and discover useful English words through playful games and listening activities.',
+      'A cheerful online learning corner for grade-four students. Practise Math and discover useful English words through playful games and listening activities.',
     aboutEnglish:
       'Welcome to our fun learning corner! Practise Math, learn useful English words and build confidence through games, listening and speaking.',
     aboutClosing: 'Choose a game, read each question carefully, and take on the challenge!',
-    footer: 'Grade 2 Fun Learning • Learn something fun every day with Wise Owl 🦉',
+    footer: 'Grade 4 Fun Learning • Learn something fun every day with Wise Owl 🦉',
     back: '← Game library',
     question: 'Question',
     of: '/',

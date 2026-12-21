@@ -18,9 +18,9 @@ export default function Header({ language, onLanguageChange }: HeaderProps) {
   return (
     <header className="site-header">
       <div className="shell header-inner">
-        <a className="brand" href="#home" aria-label="Lớp 2 Vui Học — home">
+        <a className="brand" href="#home" aria-label="Lớp 4 Vui Học — home">
           <span className="brand-mark" aria-hidden="true">🦉</span>
-          <span>Lớp 2 Vui Học</span>
+          <span>Lớp 4 Vui Học</span>
         </a>
         <nav className="main-nav" aria-label={language === 'vi' ? 'Điều hướng' : 'Navigation'}>
           {links.map(([target, label]) => (
