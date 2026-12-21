@@ -81,6 +81,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .game-art::after { position: absolute; top: 9px; left: 12px; color: white; content: "✦"; font-size: 17px; }
 .art-yellow { background: linear-gradient(135deg, #ffe18e, #ffc45c); }
 .art-purple { background: linear-gradient(135deg, #e1d7ff, #bca9ff); }
+.art-blue { background: linear-gradient(135deg, #d8efff, #a9d8f6); }
+.art-pink { background: linear-gradient(135deg, #ffe1ed, #f8b8d0); }
 .game-card h3 { margin: 13px 2px 4px; font-size: 18px; }
 .game-translation { margin: 0 2px 5px; color: #71817b; font-size: 12px; }
 .game-description { min-height: 20px; margin: 0 2px 13px; color: #7b8982; font-size: 12px; }
@@ -131,6 +133,15 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .number-input { width: min(300px, 100%); min-height: 52px; border: 2px solid #b9d9c4; border-radius: 13px; padding: 10px 14px; background: white; color: var(--ink); font-size: 22px; font-weight: 800; text-align: center; }
 .compare-expression { display: grid; grid-template-columns: 1fr 42px 1fr; align-items: center; gap: 5px; margin: 25px 0; color: var(--green); font-size: clamp(19px, 5vw, 30px); font-weight: 900; }
 .compare-versus { color: #d49b36; }
+.missing-digit-number { display: inline-flex; align-items: center; justify-self: center; color: var(--green); white-space: pre; font-size: clamp(18px, 5vw, 30px); }
+.missing-digit { display: inline-grid; width: .9em; height: 1.05em; place-items: center; margin-inline: 2px; border: 2px dashed #d49b36; border-radius: 8px; background: #fff4d6; color: #a66c12; }
+.number-sequence { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 7px; margin: 25px 0; color: var(--green); font-size: clamp(22px, 6vw, 32px); font-weight: 900; }
+.sequence-item { display: inline-flex; align-items: center; gap: 7px; }
+.sequence-arrow { color: #d49b36; font-size: .75em; }
+.sequence-value { display: inline-grid; min-width: 62px; min-height: 52px; place-items: center; border: 1px solid #dcebe0; border-radius: 12px; padding: 5px 9px; background: white; }
+.sequence-value.missing { border: 2px dashed #d49b36; background: #fff4d6; color: #a66c12; }
+.rounding-number { margin-block: 22px 8px; font-size: clamp(38px, 9vw, 56px); }
+.rounding-instruction { margin: 0 0 20px; color: var(--green); font-size: 16px; font-weight: 900; }
 .sign-options { display: flex; justify-content: center; gap: 12px; }
 .sign-button { width: 62px; height: 56px; border: 2px solid #cfe2d4; border-radius: 14px; background: white; color: var(--green); font-size: 29px; font-weight: 900; }
 .sign-button:hover, .sign-button.selected { border-color: var(--green); background: #d8f0df; transform: translateY(-2px); }
@@ -195,6 +206,11 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   .score-pill { padding: 8px 9px; font-size: 10px; }
   .question-card { padding: 21px 13px; }
   .compare-expression { grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); gap: 3px; font-size: clamp(17px, 5vw, 25px); }
+  .missing-digit-number { font-size: clamp(16px, 4.6vw, 23px); }
+  .number-sequence { gap: 4px; font-size: clamp(18px, 5.4vw, 27px); }
+  .sequence-item { gap: 4px; }
+  .sequence-value { min-width: 48px; min-height: 46px; padding-inline: 6px; }
+  .rounding-instruction { font-size: 14px; }
   .sign-options { gap: 9px; }
   .sign-button { width: 58px; height: 54px; }
 }

@@ -36,6 +36,24 @@ export default function GameLibrary({ language, onPlay }: GameLibraryProps) {
       art: 'art-purple',
       category: text.thinking,
     },
+    {
+      id: 'mystery',
+      title: text.mysteryTitle,
+      translation: text.mysteryEnglish,
+      description: text.mysteryDescription,
+      emoji: '🔎🔢✨',
+      art: 'art-blue',
+      category: text.thinking,
+    },
+    {
+      id: 'rounding',
+      title: text.roundingTitle,
+      translation: text.roundingEnglish,
+      description: text.roundingDescription,
+      emoji: '🔢🎯📐',
+      art: 'art-pink',
+      category: text.math,
+    },
   ]
 
   return (
