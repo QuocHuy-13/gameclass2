@@ -17,7 +17,17 @@ export default function Vocabulary({ language }: VocabularyProps) {
     }
 
     window.speechSynthesis.cancel()
-    window.speechSynthesis.speak(new SpeechSynthesisUtterance(word))
+
+    const utterance = new SpeechSynthesisUtterance(word)
+    const voices = window.speechSynthesis.getVoices()
+    utterance.voice =
+      voices.find((voice) => voice.lang.toLowerCase() === 'en-us') ??
+      voices.find((voice) => voice.lang.toLowerCase().startsWith('en-')) ??
+      null
+    utterance.lang = 'en-US'
+    utterance.rate = 0.9
+    utterance.pitch = 1.05
+    window.speechSynthesis.speak(utterance)
     setSpeechMessage(`${text.speaking} ${word}`)
   }
 
